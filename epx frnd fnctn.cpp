@@ -10,7 +10,7 @@ public:
 	Employee(double employeeSalary, double employeeBonus)
 		: salary(employeeSalary), bonus(employeeBonus) {}
 
-	friend double calculateTotal(const Employee& employee);
+	friend int calculateTotal(const Employee& employee);
 };
 
 double calculateTotal(const Employee& employee) {
@@ -23,4 +23,3 @@ int main() {
 	cout << "Total salary: " << calculateTotal(employee) << endl;
 	return 0;
 }
-/////////////////////////////////////////////////////////////////////
