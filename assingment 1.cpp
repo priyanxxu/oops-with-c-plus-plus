@@ -33,7 +33,6 @@ int main() {
 
     cout << "Enter first complex number:\n";
     c1.input();
-
     cout << "\nEnter second complex number:\n";
     c2.input();
 
