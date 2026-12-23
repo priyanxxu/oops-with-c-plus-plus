@@ -8,7 +8,6 @@ public:
     void input() {
         cout << "Enter real part: ";
         cin >> real;
-
         cout << "Enter imaginary part: ";
         cin >> imag;
     }
