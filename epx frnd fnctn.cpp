@@ -16,7 +16,6 @@ public:
 double calculateTotal(const Employee& employee) {
 	return employee.salary + employee.bonus;
 }
-
 int main() {
 	Employee employee(50000, 5000);
 
