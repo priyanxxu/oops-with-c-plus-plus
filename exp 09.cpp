@@ -13,7 +13,6 @@ public:
     {
         cout << "Enter Roll Number: ";
         cin >> rollNo;
-
         cout << "Enter Name: ";
         cin >> name;
 
