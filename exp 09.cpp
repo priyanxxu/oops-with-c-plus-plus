@@ -15,7 +15,6 @@ public:
         cin >> rollNo;
         cout << "Enter Name: ";
         cin >> name;
-
         cout << "Enter Marks: ";
         cin >> marks;
     }
