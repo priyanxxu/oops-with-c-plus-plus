@@ -30,7 +30,6 @@ public:
 
 int main() {
     Complex c1, c2, sum;
-
     cout << "Enter first complex number:\n";
     c1.input();
     cout << "\nEnter second complex number:\n";
