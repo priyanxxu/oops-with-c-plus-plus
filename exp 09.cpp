@@ -7,7 +7,6 @@ private:
     int rollNo;
     string name;
     float marks;
-
 public:
     void getData()
     {
