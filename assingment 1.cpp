@@ -18,7 +18,6 @@ public:
         result.imag = imag + c.imag;
         return result;
     }
-
     // Function to display complex number
     void display() {
         cout << real;
