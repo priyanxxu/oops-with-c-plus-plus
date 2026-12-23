@@ -12,7 +12,6 @@ public:
 
 	friend int calculateTotal(const Employee& employee);
 };
-
 double calculateTotal(const Employee& employee) {
 	return employee.salary + employee.bonus;
 }
