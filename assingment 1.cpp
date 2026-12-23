@@ -3,7 +3,6 @@ using namespace std;
 class Complex {
 private:
     float real, imag;
-
 public:
     // Function to input complex number
     void input() {
