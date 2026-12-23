@@ -17,7 +17,6 @@ double calculateTotal(const Employee& employee) {
 }
 int main() {
 	Employee employee(50000, 5000);
-
 	cout << "Total salary: " << calculateTotal(employee) << endl;
 	return 0;
 }
