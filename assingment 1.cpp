@@ -12,7 +12,6 @@ public:
         cout << "Enter imaginary part: ";
         cin >> imag;
     }
-
     // Function to add two complex numbers
     Complex add(Complex c) {
         Complex result;
