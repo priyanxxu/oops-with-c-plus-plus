@@ -36,7 +36,6 @@ int main() {
     c2.input();
 
     sum = c1.add(c2);
-
     cout << "\nSum = ";
     sum.display();
     return 0;
