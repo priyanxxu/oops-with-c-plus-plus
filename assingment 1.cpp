@@ -34,7 +34,6 @@ int main() {
     c1.input();
     cout << "\nEnter second complex number:\n";
     c2.input();
-
     sum = c1.add(c2);
     cout << "\nSum = ";
     sum.display();
