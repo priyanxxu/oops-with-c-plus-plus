@@ -39,6 +39,5 @@ int main() {
 
     cout << "\nSum = ";
     sum.display();
-
     return 0;
 }
